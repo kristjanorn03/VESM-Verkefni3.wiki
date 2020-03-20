@@ -16,7 +16,7 @@
    * Hvernig er skrefmótor (e. stepper motor) ólíkur hefðbundnum DC mótor? 
       *  Stepper motor er ólíkur hefðbundnum DC motor á þann hátt að hann er góður til að fá nákvæma stöðu og er oftast kassalaga og hefur fjóra víra sem koma út úr honum, DC er oftast í formi sívalnings.
    * Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor? 
-      * flestir stýrimótorar hafa hamlaða hreyfigetu en eins og servo mótorinn þá er hann góður fyrir nákvæmar hreyfingar, þrátt fyrir að séu sumar tegundir mótorsins hafa ekki þann eiginleika. Líkt og stepper mótor þá er þessi kassalaga.
+      * flestir stýrimótorar hafa hamlaða hreyfigetu en eins og servo mótorinn þá er hann góður fyrir nákvæmar hreyfingar, þrátt fyrir að séu sumar tegundir mótorsins hafa ekki þann eiginleika. Líkt og stepper mótor þá er þessi einnig kassalaga.
    * Hvernig er hægt að stjórna í hvora áttina DC mótor snýst? 
       *   
    * Hvað gerir transistor?
