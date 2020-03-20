@@ -24,5 +24,6 @@
    * Hver er munurinn á NPN og PNP transistorum?
       * NPN transistor leyfir rafmagni að að flæða þegar straumur er settur í gegnum hann á meðan PNP gerir nákvæmlega öfugt, s.s stoppar rafmagnið þegar hann er tengdur.
    * Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
-      *
+      * Það sem PWM pinninn gefur þér er eiginleikinn til að breyta afli sem afhentur er mótornum og þar með hraðann (og oft stefnu) frekar en einfaldlega stjórnun á / af, undir stjórn Arduinoins þíns.
    * Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
+      * transistorinn lætur eins og takki sem stjórnar kraftinum sem er gefinn til mótorsins
