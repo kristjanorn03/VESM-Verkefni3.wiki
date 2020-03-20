@@ -6,9 +6,9 @@
    * Afhverju þarf að tengja RW pinna í jörð ef við erum ekki að nota hann? 
       * til að gera hann óvirkann.
    * Hvað er hægt að birta marga stafi í LCD1602?
-      * 32. (2*16 í tvær línur)
+      * 32 (2*16 í tvær línur)
    * Afhverju þarf að stýra LCD1602 með nokkrum pinnum (4 eða 8) á sama tíma? útskýrðu!
-      * að nota 4 pinna lætur útkomuna komast helmingi hægar út.
+      * að nota 4 pinna í staðinn fyrir 8 lætur útkomuna komast helmingi hægar út.
    * breyttu kóðanum þannig að hann birtir nafnið þitt í línu 1 og settu dagsetningu í línu 2.
 ### Verkefni 3.2
    * 
