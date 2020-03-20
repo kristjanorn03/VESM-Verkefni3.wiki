@@ -18,8 +18,8 @@
    * Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor? 
       * flestir stýrimótorar hafa hamlaða hreyfigetu en eins og servo mótorinn þá er hann góður fyrir nákvæmar hreyfingar, þrátt fyrir að séu sumar tegundir mótorsins hafa ekki þann eiginleika. Líkt og stepper mótor þá er þessi einnig kassalaga.
    * Hvernig er hægt að stjórna í hvora áttina DC mótor snýst? 
-      *   
+      * j
    * Hvað gerir transistor?
-      * 
+      * j
    * Hver er munurinn á NPN og PNP transistorum?
       * 
