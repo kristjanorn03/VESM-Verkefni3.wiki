@@ -8,7 +8,7 @@
    * Hvað er hægt að birta marga stafi í LCD1602?
       * 32 (2*16 í tvær línur)
    * Afhverju þarf að stýra LCD1602 með nokkrum pinnum (4 eða 8) á sama tíma? útskýrðu!
-      * að nota 4 pinna í staðinn fyrir 8 lætur útkomuna komast helmingi hægar út.
+      * Ástæðan fyrir því af hverju maður þarf að nota nokkra pinna á sama tíma til þess að stýra LCD 1602 er sú að þeir eru að senda gögnin sem skjárinn tekur við og býr til myndir úr þeim.
    * breyttu kóðanum þannig að hann birtir nafnið þitt í línu 1 og settu dagsetningu í línu 2.
       * [hér er niðurstaðan](https://www.youtube.com/watch?v=SnTuQSex8jY)
 ### Verkefni 3.2
