@@ -23,3 +23,6 @@
       * Transistor er hannaður til þess að magna upp strauminn og eru þeir allir mismunandi þegar kemur að hvað þeir geta mikið.
    * Hver er munurinn á NPN og PNP transistorum?
       * NPN transistor leyfir rafmagni að að flæða þegar straumur er settur í gegnum hann á meðan PNP gerir nákvæmlega öfugt, s.s stoppar rafmagnið þegar hann er tengdur.
+   * Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
+      *
+   * Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
