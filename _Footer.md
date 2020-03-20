@@ -1,1 +1,1 @@
-Kristján Örn Vilhjálmsson - Tækniskólinn - Tölvubraut
+Kristján Örn Vilhjálmsson - Tölvubraut - Tækniskólinn 
