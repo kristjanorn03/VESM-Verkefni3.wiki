@@ -4,7 +4,7 @@
    * Hvað gerir RS pinninn á LCD?
       * leyfir microcontroller að stjórna hvort það vilji sýna gögnin eða einhverju eins og að breyta staðsetningu bendilsins.
    * Afhverju þarf að tengja RW pinna í jörð ef við erum ekki að nota hann? 
-      * til að gera hann óvirkann.
+      * Ef að RW pinninn er ekki settur í ground fer ekkert í LCD skjáinn og sömuleiðis er ekkert hægt að lesa frá honum vegna þess að hann þarf að tengjast til að sýna einhverja mynd eða lesa eitthvað, sama hvort maður ætli að notfæra sér eiginleika pinnanns eða ekki.
    * Hvað er hægt að birta marga stafi í LCD1602?
       * 32 (2*16 í tvær línur)
    * Afhverju þarf að stýra LCD1602 með nokkrum pinnum (4 eða 8) á sama tíma? útskýrðu!
