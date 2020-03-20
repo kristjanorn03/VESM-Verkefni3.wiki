@@ -20,6 +20,6 @@
    * Hvernig er hægt að stjórna í hvora áttina DC mótor snýst? 
       * til að virkja mótorinn þá tengiru aðra hliðina(hlið a) í ground og hina hliðina(hlið b) í jákvæða spennu. Ef þú myndir vilja breyta stefninu þá myndiru einfaldlega svissa frá hliðA-ground og hliðB-volt yfir í hliðA-volt og hliðB-ground.
    * Hvað gerir transistor?
-      * j
+      * Transistor er hannaður til þess að magna upp strauminn og eru þeir allir mismunandi þegar kemur að hvað þeir geta mikið.
    * Hver er munurinn á NPN og PNP transistorum?
-      * 
+      * NPN transistor leyfir rafmagni að að flæða þegar straumur er settur í gegnum hann á meðan PNP gerir nákvæmlega öfugt, s.s stoppar rafmagnið þegar hann er tengdur.
