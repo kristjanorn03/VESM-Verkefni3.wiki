@@ -1,4 +1,4 @@
-#Verkefni1
+### Verkefni1
    * Hver er helsti munurinn á Character LCDs og Graphical LCDs?
       * j
    * Hvað gerir RS pinninn á LCD?
