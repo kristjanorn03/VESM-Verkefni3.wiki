@@ -33,5 +33,5 @@
       * Transistor er notaður til að hafa stjórn á öllum straumnum sem kemur frá dc motornum, viðnámið deyfir straum sem flæðir inn í transistorinn og díóðan verndar arduino-inn eða transistorinn þegar rafmagnið er tekið af motornum.
    ### ljósmynd og virkni
    <img src="https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/1585138578319461895220221285971.jpg" alt=""> 
-* [kóðinn](https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/Verkefni3_2code.ino)
+*  [kóðinn](https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/Verkefni3_2code.ino)
 * Ég fékk þetta ekki til að  virka verklega þrátt fyrir að þetta sé aveg eins uppsett og í tinkercad þar sem þetta gekk upp.
