@@ -31,7 +31,7 @@
       *  Maður þarf að nota pwm pinna til að stjórna dc motor vegna þess að hann les skipanir í gegnum pulse width modulation og þess vegna notar maður pinna sem getur sent frá sér slíkt merki.
    * Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
       * Transistor er notaður til að hafa stjórn á öllum straumnum sem kemur frá dc motornum, viðnámið deyfir straum sem flæðir inn í transistorinn og díóðan verndar arduino-inn eða transistorinn þegar rafmagnið er tekið af motornum.
-   * [kóðinn](https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/Verkefni3_2code.ino)
    ### ljósmynd og virkni
    <img src="https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/1585138578319461895220221285971.jpg">
-   #### Ég fékk þetta ekki til að  virka verklega þrátt fyrir að þetta sé aveg eins uppsett og í tinkercad þar sem þetta gekk upp.
+* * [kóðinn](https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/Verkefni3_2code.ino)
+* Ég fékk þetta ekki til að  virka verklega þrátt fyrir að þetta sé aveg eins uppsett og í tinkercad þar sem þetta gekk upp.
