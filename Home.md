@@ -32,3 +32,5 @@
    * Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
       * Transistor er notaður til að hafa stjórn á öllum straumnum sem kemur frá dc motornum, viðnámið deyfir straum sem flæðir inn í transistorinn og díóðan verndar arduino-inn eða transistorinn þegar rafmagnið er tekið af motornum.
    * [kóðinn](https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/Verkefni3_2code.ino)
+   ### ljósmynd og virkni
+   * (https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/1585138578319461895220221285971.jpg)
