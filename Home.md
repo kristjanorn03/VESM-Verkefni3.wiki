@@ -27,3 +27,7 @@
       * Það sem PWM pinninn gefur þér er eiginleikinn til að breyta afli sem afhentur er mótornum og þar með hraðann (og oft stefnu) frekar en einfaldlega stjórnun á / af, undir stjórn Arduinoins þíns.
    * Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
       * transistorinn lætur eins og takki sem stjórnar kraftinum sem er gefinn til mótorsins
+   * Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
+      *  Maður þarf að nota pwm pinna til að stjórna dc motor vegna þess að hann les skipanir í gegnum pulse width modulation og þess vegna notar maður pinna sem getur sent frá sér slíkt merki.
+   * Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
+      * Transistor er notaður til að hafa stjórn á öllum straumnum sem kemur frá dc motornum, viðnámið deyfir straum sem flæðir inn í transistorinn og díóðan verndar arduino-inn eða transistorinn þegar rafmagnið er tekið af motornum.
