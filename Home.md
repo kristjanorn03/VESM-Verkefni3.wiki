@@ -41,5 +41,5 @@
    * Brushed DC Motor
    * Brushless DC motor
    * Stepper motor
-   [kóði](https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/DC-motor-reversing.ino)
-   [virkni](https://www.youtube.com/watch?v=2t7neTzf-VU)
+   * [kóði](https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/DC-motor-reversing.ino)
+   * [virkni](https://www.youtube.com/watch?v=2t7neTzf-VU)
