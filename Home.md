@@ -33,3 +33,13 @@
       * Transistor er notaður til að hafa stjórn á öllum straumnum sem kemur frá dc motornum, viðnámið deyfir straum sem flæðir inn í transistorinn og díóðan verndar arduino-inn eða transistorinn þegar rafmagnið er tekið af motornum.
    * [virkni](https://www.youtube.com/watch?v=AtYsg5GLiEQ)
    * [kóðinn](https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/Verkefni3_2code.ino)
+### Verkefni 3.3
+   * Hvað er hægt að gera með L293D?
+   * Hver er munurinn á L293 or L293D?
+   * Í lesson 15 er eftirfarandi kóðabútur, útskýrðu hann útfrá H-Bridge
+   * L293D er með tvo +V pinna (8 and 16), útskýrðu þá.
+   * Brushed DC Motor
+   * Brushless DC motor
+   * Stepper motor
+   [kóði](https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/DC-motor-reversing.ino)
+   [virkni](https://www.youtube.com/watch?v=2t7neTzf-VU)
