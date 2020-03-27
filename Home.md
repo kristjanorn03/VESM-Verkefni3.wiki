@@ -35,11 +35,18 @@
    * [kóðinn](https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/Verkefni3_2code.ino)
 ### Verkefni 3.3
    * Hvað er hægt að gera með L293D?
+      * það er hægt að keyra 2 mótora samstundis. kemur að góðum notum þegar er notaður með DC motor þar sem hann getur meðal annars látið vélmenni fara fram og aftur. 
    * Hver er munurinn á L293 or L293D?
+      *  Helsti munurinn á L293D og L293 er sá að L293D er með innbyggða díóðu og að áframhaldandi straumur í L293 Outputs er 1 Amper á meðan í L293D Outputs er hann 600 mA
    * Í lesson 15 er eftirfarandi kóðabútur, útskýrðu hann útfrá H-Bridge
+      * kóða búturinn er lesinn þannig að enable pin eða pinni 1 H-Bridge byrjar ferlið þannig að mótorinn snúist og er þá á þeim hraða sem speed gefur upp. Síðan eru in1 og in2 pinnarnir stilltir eftir hvaða átt mótorinn á að snúast og þeir verða alltaf að vera öfugt stilltir við hvorn annan til að þess að láta hann snúast.
    * L293D er með tvo +V pinna (8 and 16), útskýrðu þá.
+      * +V pinnarnir tveir eru þannig hannaðir að pinni 8 sendir rafmagn á mótorana og pinni 16 útvegar rafmagn fyrir chip rökfræðina.
    * Brushed DC Motor
+     * eru notaðir í t.d. þráðlausum borum og jafnvel lestum og bílum. Þessir mótorar eru fínir í það vegna þess að þeir geta verið bæði litlir og stórir og eru þeir skilvirkir og léttleiknir.
    * Brushless DC motor
+     * eru notaðir í t.d. drifu og viftum og eru tilvalnir í það þar sem þeir eru hljóðlátir og einfaldir þar sem þeir eru knúnnir áfram af rafrænni orku og gefa ekki frá sér neista eins og Brushless mótorar en það getur ollið vandræðum.
    * Stepper motor
+     * tilvalin fyrir mjög nákvæmar hreyfingar og nákvæmin hraða og er notaður í t.d. klukkum, prenturum, 3D prenturum  og róbótum.
    * [kóði](https://github.com/kristjanorn03/VESM-Verkefni3/blob/master/DC-motor-reversing.ino)
    * [virkni](https://www.youtube.com/watch?v=2t7neTzf-VU)
